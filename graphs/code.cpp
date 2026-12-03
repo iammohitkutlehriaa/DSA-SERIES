@@ -92,8 +92,7 @@ public:
             if (!vis[v])
             {
 
-                if (pathHelper(v, dest, vis))
-                    ;
+                if (pathHelper(v, dest, vis));
                 return true;
             }
         }
